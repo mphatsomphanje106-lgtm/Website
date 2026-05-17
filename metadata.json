@@ -1,0 +1,8 @@
+{
+  "name": "Burger Fire",
+  "description": "Flame-grilled burger perfection delivered fast. Experience the heat of genuine fire-grilled beef.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
